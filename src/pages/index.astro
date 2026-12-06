@@ -10,7 +10,9 @@ const apps = await getCollection('apps');
 const hardware = await getCollection('hardware');
 const music = await getCollection('music');
 
-const rawProjects = [...apps, ...hardware, ...music].filter(p => p.data.featured);
+// Music is hidden for now (a "currently in the works" card is shown instead).
+// To bring it back, add `...music` to this list again.
+const rawProjects = [...apps, ...hardware].filter(p => p.data.featured);
 
 // Custom sort: datune, pixelsync, tabula, klang, holdthatgate, mindthetrack
 const priorityOrder = ['datune', 'pixelsync', 'tabula', 'klang', 'holdthatgate', 'mindthetrack'];
@@ -41,7 +43,7 @@ const personSchema = JSON.stringify({
         Crafting digital & <br class="hidden md:block"/> physical experiences.
       </h1>
       <p class="text-xl md:text-2xl text-zinc-400 max-w-2xl mx-auto font-medium">
-        I'm a developer and creator exploring the intersection of software, hardware, and sound.
+        I'm a developer and creator who just likes making things: games, apps, music and electronic hardware.
       </p>
     </div>
   </section>
@@ -119,6 +121,15 @@ const personSchema = JSON.stringify({
         </section>
       );
     })}
+
+    {/* Music placeholder: shown while the music page is hidden */}
+    <section class="project-section opacity-0 translate-y-12 transition-all duration-1000 ease-out" data-category="Music">
+      <div class="rounded-3xl border border-dashed border-zinc-800 bg-zinc-900/30 px-8 py-16 md:py-20 text-center">
+        <span class="text-sm font-mono uppercase tracking-widest text-zinc-500">Music</span>
+        <h2 class="mt-4 text-3xl md:text-4xl font-bold text-white tracking-tight">Currently in the works</h2>
+        <p class="mt-4 text-lg text-zinc-400 font-light">New music is on its way. Check back soon.</p>
+      </div>
+    </section>
   </div>
 
   {/* About Me Section */}
@@ -128,7 +139,7 @@ const personSchema = JSON.stringify({
       <h2 class="text-sm font-mono uppercase tracking-widest text-blue-400 mb-6">About me</h2>
       <h3 class="text-4xl md:text-6xl font-bold text-white mb-8 tracking-tighter">David Culjak</h3>
       <p class="text-xl md:text-2xl text-zinc-400 leading-relaxed font-light">
-        I build electronic hardware, develop apps and games, and have enjoyed making music for a long time. Driven by pure incentive and curiosity, I love bridging the gap between physical hardware and digital software to create unique, immersive experiences.
+        I just like creating stuff. Games, apps, music, electronic hardware: if it sparks my curiosity, I want to build it. My favourite projects are the ones where physical hardware and software come together.
       </p>
       
       <div class="mt-12 flex flex-wrap justify-center items-center gap-6">

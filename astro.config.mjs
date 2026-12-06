@@ -11,5 +11,6 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()]
   },
-  integrations: [sitemap()]
+  // Music pages are hidden for now, so keep them out of the sitemap
+  integrations: [sitemap({ filter: (page) => !page.includes('/music/') })]
 });

@@ -12,7 +12,7 @@ interface Props {
 const { 
   title, 
   description = "Crafting digital and physical experiences. Apps, Hardware, Music.",
-  image = "/logo.jpg",
+  image = "/logo-full.png",
   schema
 } = Astro.props;
 
@@ -28,10 +28,10 @@ const canonicalURL = new URL(Astro.url.pathname, siteUrl);
     <meta charset="UTF-8" />
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=5" />
-    <link rel="icon" type="image/png" href="/favicon.png?v=5" />
-    <link rel="shortcut icon" type="image/png" href="/favicon.png?v=5" />
-    <link rel="apple-touch-icon" href="/favicon.png?v=5" />
+    <link rel="icon" href="/favicon.ico?v=6" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png?v=6" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
     <link rel="canonical" href={canonicalURL} />
     <meta name="generator" content={Astro.generator} />
     
@@ -127,7 +127,7 @@ const canonicalURL = new URL(Astro.url.pathname, siteUrl);
       <div class="fixed top-0 left-0 right-0 z-50 w-full bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800/50 shadow-sm">
         <header class="w-full max-w-5xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
           <a href="/" class="flex items-center gap-3 hover:opacity-80 transition-opacity">
-            <img src="/logo.jpg" alt="Davaworks Logo" class="w-10 h-10 object-cover rounded-xl shadow-lg border border-zinc-800" />
+            <img src="/logo-crest.png" alt="Davaworks Logo" class="w-10 h-10 object-cover rounded-xl shadow-lg border border-zinc-800" />
             <span class="text-2xl font-bold tracking-tighter text-white">davaworks.</span>
           </a>
           <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-sm font-medium text-zinc-400">
