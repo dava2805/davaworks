@@ -14,8 +14,8 @@ const music = await getCollection('music');
 // To bring it back, add `...music` to this list again.
 const rawProjects = [...apps, ...hardware].filter(p => p.data.featured);
 
-// Custom sort: datune, pixelsync, tabula, klang, holdthatgate, mindthetrack
-const priorityOrder = ['datune', 'pixelsync', 'tabula', 'klang', 'holdthatgate', 'mindthetrack'];
+// Custom sort: shunty, datune, pixelsync, tabula, klang, holdthatgate, mindthetrack
+const priorityOrder = ['shunty', 'datune', 'pixelsync', 'tabula', 'klang', 'holdthatgate', 'mindthetrack'];
 const allProjects = rawProjects.sort((a, b) => {
   const indexA = priorityOrder.indexOf(a.id);
   const indexB = priorityOrder.indexOf(b.id);
