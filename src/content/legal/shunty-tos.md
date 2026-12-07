@@ -5,7 +5,7 @@ coverImage: "../../assets/projects/shunty/icon.png"
 
 **Last Updated:** December 7, 2026
 
-These terms are between you and David Culjak, c/o Online-Impressum 2174, Europaring 90, 53757 Sankt Augustin, Germany ("I", "me"), the maker of Shunty. By playing Shunty or using its online features you agree to them. For the App Store version, Apple's Standard License Agreement (EULA) applies as well.
+These terms are between you and David Culjak (contact details in the [Imprint](/legal/impressum/)) ("I", "me"), the maker of Shunty. By playing Shunty or using its online features you agree to them. For the App Store version, Apple's Standard License Agreement (EULA) applies as well.
 
 **1. The game and the purchase.** You may play Shunty for your own, non-commercial use. The first worlds are free; "Unlock All Worlds" is a one-time purchase made through Apple or Google under their terms. Refunds are handled by Apple or Google.
 
@@ -17,7 +17,7 @@ These terms are between you and David Culjak, c/o Online-Impressum 2174, Europar
 
 **5. Online features may change.** I keep the gallery, sync and other online features running as well as I can, but they may be paused, changed or ended. The game itself and your progress on your device keep working offline.
 
-**6. Liability.** The game is offered as it is. I am fully liable for intent and gross negligence and for injury to life, body or health. For slight negligence I am liable only for breaching essential obligations, limited to the damage typical and foreseeable for such a game. Mandatory consumer law stays unaffected.
+**6. Liability.** I am fully liable for intent and gross negligence, for injury to life, body or health, and under the Product Liability Act. For slight negligence I am liable only if I breach an essential obligation (one that makes the game possible at all and that you may rely on), and then only for the damage typical and foreseeable for such a game. Your statutory rights as a consumer, including for the paid unlock, stay unaffected.
 
 **7. Changes.** I may update these terms; the new version is posted here with a new date. If you keep using the online features after a change, the new terms apply.
 

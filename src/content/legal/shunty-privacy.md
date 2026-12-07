@@ -5,7 +5,7 @@ coverImage: "../../assets/projects/shunty/icon.png"
 
 **Last Updated:** December 7, 2026
 
-**Who is responsible:** David Culjak, c/o Online-Impressum 2174, Europaring 90, 53757 Sankt Augustin, Germany, mindthetrack25@gmail.com ("I", "me").
+**Who is responsible:** David Culjak (contact details in the [Imprint](/legal/impressum/)), mindthetrack25@gmail.com ("I", "me").
 
 **The short version:** no ads, no tracking, no analytics, no selling of data. The game asks for no email, no real name and no location. Online features use an anonymous account and only the data they need.
 
