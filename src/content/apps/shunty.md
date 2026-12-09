@@ -27,6 +27,22 @@ You drive the engine, flip the points and couple wagons by touch. There are no t
 
 Every one of the 160+ puzzles across 8 hand-built worlds is checked by a solver and playtested.
 
+<div class="not-prose my-12 overflow-hidden rounded-2xl md:rounded-3xl border border-zinc-800 bg-zinc-950 shadow-2xl">
+  <video
+    autoplay
+    muted
+    loop
+    playsinline
+    controls
+    preload="metadata"
+    class="w-full h-auto"
+    poster="/projects/shunty/shunty_preview_poster.jpg"
+  >
+    <source src="/projects/shunty/shunty_preview.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+</div>
+
 ## What's Inside
 
 - **160+ puzzles in 8 worlds** – sunny meadows, frosty peaks, a dino volcano, a space planet, a sunken city and more
