@@ -19,12 +19,20 @@ appStoreLink: "#"
   />
 </div>
 
+## A Classic Puzzle, Made Cozy
+
+Model railway fans have played shunting puzzles on their layouts for decades: a little engine, a few wagons, a yard that's too small, and one right order to sort them into. Shunty turns that quiet, clever puzzle into a toy-like game anyone can pick up.
+
+You drive the engine, flip the points and couple wagons by touch. There are no timers and no way to fail – unlimited undo, a hint whenever you're stuck. The first puzzles take seconds. Later ones, with turntables, space tunnels and oil tankers that must never touch the engine, will make you stop and think, and then grin when it clicks.
+
+Every one of the 160+ puzzles across 8 hand-built worlds is checked by a solver and playtested.
+
 ## What's Inside
 
-- **Over 180 puzzles in 8 worlds** – sunny meadows, frosty peaks, a dino volcano, a space planet, a sunken city and more
+- **160+ puzzles in 8 worlds** – sunny meadows, frosty peaks, a dino volcano, a space planet, a sunken city and more
 - **No timers, no failing** – unlimited undo and a hint whenever you need one
 - **A new daily puzzle**, made just for you
-- **Build your own** train yards and props, and share them in the online gallery
+- **Build your own** train yards with tracks, scenery, weather and custom props, and share them in the online gallery
 - **Play worlds made by other players** and like your favourites
 - **Dress up your villager** and race friends nearby
 - **Plays offline. No ads, no subscription.**
