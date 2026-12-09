@@ -31,9 +31,10 @@ appStoreLink: "#"
 
 ## Free to Start
 
-The first three worlds are free. One purchase unlocks every world, the gallery and sync between your iPhone, iPad and Mac.
+The first three worlds are free. One purchase unlocks every world. Included for free: the online gallery and cloud save across your iPhone, iPad and Mac (internet needed; online features may change or end).
 
 ---
 
+[Help & Support](/legal/shunty-help/) •
 [Privacy Policy](/legal/shunty-privacy/) •
 [Terms of Service](/legal/shunty-tos/)
