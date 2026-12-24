@@ -126,12 +126,12 @@ const canonicalURL = new URL(Astro.url.pathname, siteUrl);
     <div class="relative z-10 flex flex-col min-h-screen pt-[88px] md:pt-[104px]">
       <div class="fixed top-0 left-0 right-0 z-50 w-full bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800/50 shadow-sm">
         <header class="w-full max-w-5xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
-          <a href="/" class="flex items-center gap-3 hover:opacity-80 transition-opacity">
+          <a href="/" data-home-link class="flex items-center gap-3 hover:opacity-80 transition-opacity">
             <img src="/logo-crest.png" alt="Davaworks Logo" class="w-10 h-10 object-cover rounded-xl shadow-lg border border-zinc-800" />
             <span class="text-2xl font-bold tracking-tighter text-white">davaworks.</span>
           </a>
           <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-sm font-medium text-zinc-400">
-            <a href="/" class="hover:text-white transition-colors">Home</a>
+            <a href="/" data-home-link class="hover:text-white transition-colors">Home</a>
             <a href="/?filter=Apps#projects" class="hover:text-white transition-colors">Apps</a>
             <a href="/?filter=Hardware#projects" class="hover:text-white transition-colors">Hardware</a>
             <a href="/?filter=Music#projects" class="hover:text-white transition-colors">Music</a>
@@ -293,6 +293,22 @@ const canonicalURL = new URL(Astro.url.pathname, siteUrl);
           });
         });
       });
+    </script>
+    <script>
+      // "Home" (and the logo) always show all projects. When already on the home
+      // page, reset the filter to "All" and scroll to the top instead of reloading.
+      // Runs in the capture phase so it comes before the page-transition router.
+      document.addEventListener('click', (e) => {
+        const link = e.target instanceof Element ? e.target.closest('a[data-home-link]') : null;
+        if (!link || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        if (window.location.pathname !== '/') return; // normal navigation loads "All"
+        e.preventDefault();
+        e.stopPropagation();
+        const allBtn = document.querySelector('.filter-btn[data-filter="All"]');
+        if (allBtn instanceof HTMLElement) allBtn.click();
+        window.history.replaceState(window.history.state, '', '/');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }, true);
     </script>
   </body>
 </html>
